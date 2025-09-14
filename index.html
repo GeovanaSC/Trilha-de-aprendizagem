@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Meu primeiro CSS</title>
+    <h1>Parte 1: O Básico e a Sintaxe</h1>
+    <link rel="stylesheet" href="style.css">
+    
+</head>
+<body>
+    <p class="destaque">Este paragrafo esta em destaque.</p>
+    <h1 id="tituloPrincipal">Meu Título Principal</h1>
+    
+    <div>
+        <p>Parágrafo dentro de div (deve ficar roxo).</p>
+    </div>
+    
+    <h1>Fonte Arial</h1>
+    <h2>Fonte Helvetica</h2>
+    <h3>Fonte Sans</h3>
+
+    <br>
+
+    <h1>Parte 2: Textos e Fontes</h1>
+
+    <p style="font-family: 'Times New Roman', Georgia, serif, Arial, sans-serif">
+        Parágrafo com lista de fontes (serif -> sans-serif)
+    </p>
+    <p style="text-indent: 30px; max-width: 600px;">
+        CSS é uma linguagem de estilo usada para criar a aparência visual e o layout de documentos web, como páginas HTML, separando o conteúdo da sua apresentação.
+        Através de propriedades como cor, fonte, espaçamento e animações, o CSS permite controlar como os elementos são exibidos em diferentes ecrãs ou outros meios. 
+    </p>
+    <p style="text-transform: uppercase; text-decoration: underline;">
+        Este texto ficará em maiúsculas e sublinhado.
+    </p>
+    <p style="text-align: left;">Parágrafo à esquerda. </p>
+    <p style="text-align: right;">Parágrafo à direita. </p>
+    <p style="text-align: center;">Parágrafo ao centro.</p>
+    
+    <br>
+
+    <h1>Parte 3: Unidades de Cores</h1>
+
+    <p style="font-size: 16px;">Parágrafo com fonte 16px.</p>
+    <p class="pequeno" style="font-size: 12pt;">Parágrafo com fonte 12pt</p>
+    <div style="font-size: 20px;">
+        <p style="font-size: 1.5rem;">Parágrafo com 1.5rem (relativo ao pai)</p>
+    </div>
+    <div style="font-size: 1.5rem;">
+        <p style="font-size: 1.5rem;">Parágrafo com 1.5rem (relativo à raiz)</p>
+    </div>
+    <div style="background-color: blue; color: white; padding: 10px;">
+        Fundo azul, texto branco.
+    </div>
+    <div style="background-color: rgb(255, 99, 71); color: rgb(255,255,255); padding:10px;">
+        Fundo com rgb(255,99,71).
+    </div>
+    <div style="background-color: #FF6347; color: #ffffff; padding: 10px;">
+        Fundo com #FF6347 (hex).
+    </div>
+
+    <br>
+
+    <h1>Parte 4: Organização e Prioridade</h1>
+
+    <p style="color:red"> Este parágrafo ficará vermelho por causa do estilo inline</p>
+
+    <p class="paragrafo" id="paragrafoID">Este paragrafo ficará laranja (prioridade do ID).</p>
+
+</body>
+</html>
